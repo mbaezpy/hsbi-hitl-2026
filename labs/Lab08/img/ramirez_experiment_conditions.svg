@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="708" viewBox="0 0 1600 708" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Experimental conditions in Ramírez et al. 2019: machine-generated highlighting</title>
+<desc id="diagram-desc">Workers classify scientific abstracts under six assistance conditions: baseline, BertSum, Refresh, Bert-QA, AggrML, and 100 percent ML expert-selected highlights. The worker label and decision time are recorded. Correctness is computed against the reference label. Document length and highlight quality are contextual variables.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M 0 1 L 7 4.5 L 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="1600" height="708" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0" />
+<text x="48" y="53" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#111827" text-anchor="start" >Same task, different machine assistance</text>
+<text x="48" y="86" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#65717D" text-anchor="start" >Experiment 3  ·  Machine-generated text highlighting  ·  Ramírez et al. (2019)</text>
+<line x1="48" y1="104" x2="1552" y2="104" stroke="#E5E9ED" stroke-width="1.5" stroke-linecap="round" />
+<text x="48" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start" >1  ANNOTATION INPUT</text>
+<text x="359" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start" >2  ASSIGNED HIGHLIGHTING CONDITION</text>
+<text x="1193" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start" >3  HUMAN RESPONSE</text>
+<rect x="48" y="184" width="262" height="386" rx="12" fill="#F9FAFB" stroke="#D9DEE5" stroke-width="1.4" />
+<text x="68" y="218" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start" >Scientific abstract</text>
+<text x="68" y="247" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52606D" text-anchor="start" >Same binary question</text>
+<rect x="68" y="271" width="222" height="159" rx="8" fill="#FFFFFF" stroke="#E0E5EA" stroke-width="1" />
+<text x="82" y="297" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#4B5563" text-anchor="start" >Title + abstract</text>
+<rect x="82" y="309" width="174" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="324" width="192" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="339" width="163" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="354" width="186" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="369" width="168" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="384" width="194" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<rect x="82" y="399" width="140" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0" />
+<text x="68" y="466" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start" >Is this study about</text>
+<text x="68" y="492" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start" >older adults (60+)?</text>
+<rect x="68" y="514" width="88" height="33" rx="16" fill="#FFFFFF" stroke="#B6C0CB" stroke-width="1.3" />
+<text x="112" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#364152" text-anchor="middle" >YES</text>
+<rect x="164" y="514" width="88" height="33" rx="16" fill="#FFFFFF" stroke="#B6C0CB" stroke-width="1.3" />
+<text x="208" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#364152" text-anchor="middle" >NO</text>
+<rect x="359" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="375" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >Baseline</text>
+<text x="375" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >No highlighting</text>
+<rect x="375" y="257" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="269" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="281" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="293" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="305" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="618" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="634" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >BertSum</text>
+<text x="634" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >Extractive summary</text>
+<rect x="634" y="257" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="269" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="281" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="293" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="305" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="672.0" y="266" width="110.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="658.0" y="290" width="85.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="877" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="893" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >Refresh</text>
+<text x="893" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >Extractive summary</text>
+<rect x="893" y="257" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="269" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="281" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="293" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="305" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="909.0" y="254" width="125.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="948.0" y="290" width="80.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="359" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="375" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >Bert-QA</text>
+<text x="375" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >Question-based passage</text>
+<rect x="375" y="432" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="444" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="456" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="468" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="375" y="480" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="415.0" y="453" width="99.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="618" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="634" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >AggrML</text>
+<text x="634" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >Aggregated model highlights</text>
+<rect x="634" y="432" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="444" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="456" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="468" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="634" y="480" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="681.0" y="429" width="101.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="653.0" y="453" width="120.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="877" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5" />
+<text x="893" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start" >100%ML</text>
+<rect x="1047" y="368" width="53" height="22" rx="10" fill="#F6EBC8" stroke="none" stroke-width="0" />
+<text x="1073.5" y="383" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#5B471B" text-anchor="middle" >curated</text>
+<text x="893" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start" >Expert-selected highlights</text>
+<rect x="893" y="432" width="170.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="444" width="185.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="456" width="145.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="468" width="176.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="893" y="480" width="160.0" height="5.2" rx="2.6" fill="#BEC7D0" stroke="none" stroke-width="0" />
+<rect x="945.0" y="441" width="90.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="910.0" y="477" width="133.0" height="11" rx="2" fill="#F6D77E" stroke="none" stroke-width="0" />
+<rect x="359" y="533" width="756" height="37" rx="7" fill="#F8FAFC" stroke="#E3E8EF" stroke-width="1" />
+<text x="737" y="558" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#465569" text-anchor="middle" >Six conditions; the annotation question and response format stay the same</text>
+<rect x="1193" y="184" width="358" height="386" rx="12" fill="#F9FAFB" stroke="#D9DEE5" stroke-width="1.4" />
+<text x="1218" y="218" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start" >Worker reads &amp; decides</text>
+<text x="1218" y="247" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52606D" text-anchor="start" >with the assigned support</text>
+<line x1="1218" y1="271" x2="1525" y2="271" stroke="#E1E5E9" stroke-width="1.5" stroke-linecap="round" />
+<rect x="1218" y="294" width="307" height="62" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1" />
+<text x="1235" y="320" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start" >Worker label</text>
+<text x="1235" y="341" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start" >Relevant / not relevant</text>
+<rect x="1218" y="370" width="307" height="62" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1" />
+<text x="1235" y="396" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start" >Decision time</text>
+<text x="1235" y="417" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start" >Seconds per judgment</text>
+<rect x="1218" y="446" width="307" height="95" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1" />
+<text x="1235" y="471" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start" >Derived: correctness</text>
+<text x="1235" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start" >Compare worker label</text>
+<text x="1235" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start" >with reference label</text>
+<line x1="314" y1="376" x2="350" y2="376" stroke="#475569" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1121" y1="376" x2="1184" y2="376" stroke="#475569" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="48" y1="603" x2="1552" y2="603" stroke="#E5E9ED" stroke-width="1.5" stroke-linecap="round" />
+<text x="48" y="638" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start" >Also examined:</text>
+<rect x="206" y="617" width="270" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="341" y="642" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#334155" text-anchor="middle" >Document length</text>
+<rect x="490" y="617" width="306" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="643" y="642" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#334155" text-anchor="middle" >Highlighting quality</text>
+<rect x="810" y="617" width="362" height="38" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="991" y="642" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="500" fill="#334155" text-anchor="middle" >Amount of text highlighted</text>
+<text x="48" y="686" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#77818E" text-anchor="start" >Schematic overview; highlight positions are illustrative, not actual study documents.</text>
+</svg>

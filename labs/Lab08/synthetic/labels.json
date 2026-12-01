@@ -1,0 +1,201 @@
+
+{
+  "account_access_passcode": {
+    "description": "The customer cannot access their banking account or app because they forgot, do not know, or cannot use their access passcode.",
+    "cases": [
+      {
+        "name": "Forgotten passcode",
+        "guidance": "The customer cannot remember their banking app or account access passcode and wants to recover access or reset the code."
+      },
+      {
+        "name": "Passcode not working",
+        "guidance": "The customer believes they know their passcode, but the banking app repeatedly rejects it. They need help restoring account access."
+      },
+      {
+        "name": "Blocked dependent task",
+        "guidance": "The customer wants to perform another banking task, such as making a transfer, checking a payment, or viewing transactions, but cannot proceed because of a passcode problem. The underlying request concerns account access."
+      },
+      {
+        "name": "Unclear login difficulty",
+        "guidance": "The customer describes difficulty signing in without clearly explaining the cause, but provides some indication that their access passcode is forgotten, incorrect, or not accepted."
+      }
+    ],
+    "boundary_guidance": "The primary problem must concern the account or app access passcode. Other banking activities may appear as consequences of being unable to log in, but they must not become independent requests. Avoid cases primarily about card PINs, identity verification, or transfers that fail after successful login."
+  },
+  "bank_transfer_pending": {
+    "description": "The customer has initiated a bank transfer that is still pending, processing, or not yet completed.",
+    "cases": [
+      {
+        "name": "Explicit pending status",
+        "guidance": "The customer has initiated a transfer and can see that it remains pending, processing, or waiting for completion in the banking app."
+      },
+      {
+        "name": "Unexpected processing delay",
+        "guidance": "A domestic or international transfer is taking longer than expected. The customer wants to know why processing has not finished or when it will complete."
+      },
+      {
+        "name": "Consequences of a pending transfer",
+        "guidance": "The unresolved transfer is preventing the customer from paying rent, completing a purchase, meeting a deadline, or fulfilling another obligation. The primary problem remains the transfer's pending status."
+      },
+      {
+        "name": "Recipient waiting for pending funds",
+        "guidance": "The recipient is waiting for money, and the sender can see that the outgoing transfer is still pending or has not finished processing."
+      }
+    ],
+    "boundary_guidance": "Focus on an outgoing transfer that has not completed processing. If the transfer is explicitly pending, prefer this intent even if the recipient is also waiting for the funds. If the central complaint is that the recipient has not received money and no pending status is established, prefer bank_transfer_not_received. Avoid card payments and cash withdrawals."
+  },
+  "bank_transfer_not_received": {
+    "description": "The customer reports that money sent through a bank transfer has not arrived at the intended recipient.",
+    "cases": [
+      {
+        "name": "Recipient reports missing funds",
+        "guidance": "The sender believes they have transferred the money, but the intended recipient says it has not arrived. The sender may not know the transfer's exact processing status."
+      },
+      {
+        "name": "Completed transfer not received",
+        "guidance": "The sender sees that the transfer was completed or sent successfully, but the recipient still has not received the funds."
+      },
+      {
+        "name": "Missing payment with consequences",
+        "guidance": "Money intended for a landlord, family member, friend, seller, or another recipient has not arrived, creating concern, inconvenience, or urgency."
+      },
+      {
+        "name": "Investigating a missing transfer",
+        "guidance": "The customer has checked transfer details, waited for delivery, or contacted the recipient and now wants help understanding where the money went."
+      }
+    ],
+    "boundary_guidance": "The central complaint is nonreceipt of transferred funds by the intended recipient. The sender does not need to confirm that processing was completed. However, if the message explicitly establishes that the outgoing transfer is still pending or processing, prefer bank_transfer_pending. Do not generate cases about declined card payments or unauthorized transfers."
+  },
+  "card_payment_pending": {
+    "description": "A card purchase or payment remains pending or has not finished processing.",
+    "cases": [
+      {
+        "name": "Recent purchase still pending",
+        "guidance": "The customer made a card purchase in a shop, restaurant, or online, and the payment continues to appear as pending."
+      },
+      {
+        "name": "Unresolved merchant payment",
+        "guidance": "A merchant appears to have accepted or initiated a purchase, but the payment is still processing or its final status has not been confirmed."
+      },
+      {
+        "name": "Pending hold on available funds",
+        "guidance": "A pending card payment is temporarily affecting the customer's available balance. They want to know when the payment or hold will be resolved."
+      },
+      {
+        "name": "Unclear checkout outcome",
+        "guidance": "The customer experienced an unusual checkout or payment process and now sees a pending transaction. They are unsure whether the payment will complete."
+      }
+    ],
+    "boundary_guidance": "Focus on the unresolved processing status of a card payment. A pending transaction is not necessarily a failed payment. If the payment was explicitly rejected or declined, prefer card_payment_declined. If the main complaint concerns multiple charges for one purchase, prefer card_payment_duplicated. Avoid ATM withdrawals and bank transfers."
+  },
+  "card_payment_declined": {
+    "description": "The customer attempted a card payment that was declined, rejected, or otherwise unsuccessful.",
+    "cases": [
+      {
+        "name": "Declined in-store payment",
+        "guidance": "The customer tries to pay at a physical store, restaurant, or other merchant, but their card payment is refused or fails."
+      },
+      {
+        "name": "Declined online payment",
+        "guidance": "The customer attempts an online purchase, subscription, or other internet payment, but the card transaction is rejected."
+      },
+      {
+        "name": "Repeated failed attempts",
+        "guidance": "The customer tries to make a card payment multiple times, perhaps using different terminals or retrying checkout, but the payment continues to fail."
+      },
+      {
+        "name": "Unexpected decline with consequences",
+        "guidance": "A card payment is rejected even though the customer believes their card should work. The failed transaction prevents an urgent or important purchase."
+      }
+    ],
+    "boundary_guidance": "An actual card payment attempt must have been declined, rejected, or unsuccessful. Do not confuse this with a payment that is still pending. General questions about whether a merchant, country, or service accepts the card belong to card_acceptance. If repeated payment attempts resulted in multiple successful charges, the primary issue may be card_payment_duplicated."
+  },
+  "card_payment_duplicated": {
+    "description": "The customer sees multiple charges or transaction entries for what should be one card purchase.",
+    "cases": [
+      {
+        "name": "Same merchant charged twice",
+        "guidance": "The customer discovers two or more charges from the same merchant for a purchase they made only once."
+      },
+      {
+        "name": "Duplicate charge after retrying",
+        "guidance": "The customer retries a checkout or card payment after an apparent failure, then discovers that the purchase resulted in multiple charges."
+      },
+      {
+        "name": "Repeated statement entries",
+        "guidance": "The customer notices identical or very similar card payment entries on their account statement and suspects that one purchase was recorded more than once."
+      },
+      {
+        "name": "Request to reverse an extra charge",
+        "guidance": "The customer wants one of multiple charges for the same purchase refunded, reversed, or investigated. The duplicate charge is the reason for the request."
+      }
+    ],
+    "boundary_guidance": "The primary complaint must involve multiple charges or transaction entries associated with one intended purchase. Avoid ordinary repeated purchases, multiple legitimate transactions, or a single pending authorization without evidence of duplication. A payment that simply failed belongs to card_payment_declined."
+  },
+  "cash_withdrawal_pending": {
+    "description": "An attempted cash withdrawal remains pending or processing.",
+    "cases": [
+      {
+        "name": "Successful withdrawal still pending",
+        "guidance": "The customer withdrew cash from an ATM, but the transaction continues to show as pending or processing in their account."
+      },
+      {
+        "name": "Failed ATM attempt still pending",
+        "guidance": "The customer attempted a cash withdrawal, the machine did not dispense money or the attempt appeared to fail, but a pending withdrawal transaction remains visible."
+      },
+      {
+        "name": "Unresolved withdrawal amount",
+        "guidance": "The amount of an attempted cash withdrawal appears reserved, held, or unresolved in the account, and the customer wants to know when the transaction will settle."
+      },
+      {
+        "name": "Concern about an incomplete withdrawal",
+        "guidance": "The customer needs access to their money and is concerned that an ATM withdrawal has not completed properly. The transaction's unresolved status is the main issue."
+      }
+    ],
+    "boundary_guidance": "The customer recognizes the withdrawal attempt as their own, and the issue concerns a pending or unresolved transaction. If the customer denies making or authorizing the withdrawal, prefer cash_withdrawal_unrecognized, even if the transaction is also pending. Avoid card purchases and bank transfers."
+  },
+  "cash_withdrawal_unrecognized": {
+    "description": "The customer finds a cash withdrawal on their account that they do not recognize or believe they authorized.",
+    "cases": [
+      {
+        "name": "Unknown withdrawal on statement",
+        "guidance": "The customer notices a cash withdrawal listed in their account history but has no recollection of making it."
+      },
+      {
+        "name": "Suspicious location or amount",
+        "guidance": "The customer sees an ATM withdrawal from an unfamiliar location or for an unexpected amount and wants to know why it appears on their account."
+      },
+      {
+        "name": "Withdrawal despite possessing the card",
+        "guidance": "The customer discovers a cash withdrawal they did not make, even though their card is still in their possession."
+      },
+      {
+        "name": "Suspected unauthorized cash withdrawal",
+        "guidance": "The customer suspects that someone else withdrew cash from their account without permission and wants the transaction investigated or their account protected."
+      }
+    ],
+    "boundary_guidance": "The defining problem is that the customer does not recognize or authorize the cash withdrawal. Its processing status is secondary. If a customer recognizes their own withdrawal but it remains unresolved, prefer cash_withdrawal_pending. Avoid unrecognized card purchases, bank transfers, and other transaction types."
+  },
+  "card_acceptance": {
+    "description": "The customer asks whether or where their bank card can be used for payments.",
+    "cases": [
+      {
+        "name": "Acceptance at merchants",
+        "guidance": "The customer wants to know whether their card is accepted at particular shops, restaurants, businesses, or types of merchants."
+      },
+      {
+        "name": "Online card acceptance",
+        "guidance": "The customer asks whether the card can be used for internet purchases, online services, subscriptions, or particular payment platforms."
+      },
+      {
+        "name": "Card use while traveling",
+        "guidance": "The customer wants to know whether their card will be accepted in another country or in a particular travel-related payment situation."
+      },
+      {
+        "name": "Payment acceptance restrictions",
+        "guidance": "The customer asks about limitations on using the card at certain merchants, in certain situations, or for particular types of purchases."
+      }
+    ],
+    "boundary_guidance": "The customer is asking about card acceptance, supported merchants, or permitted payment situations. No specific failed transaction needs to have occurred. If the customer reports that an actual payment attempt was declined or rejected, prefer card_payment_declined. Avoid questions about card delivery, activation, PIN recovery, or ATM withdrawal processing."
+  }
+}

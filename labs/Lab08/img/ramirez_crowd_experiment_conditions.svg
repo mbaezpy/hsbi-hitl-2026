@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="708" viewBox="0 0 1600 708" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">Ramírez et al. 2019 — crowd-generated highlighting experiment</title>
+<desc id="diagram-desc">Six between-worker assistance conditions for the same classification task: baseline without highlights; 0, 33, 66 or 100 percent of documents with useful highlights among groups of three documents; and aggregation of crowd-generated highlights. Workers classify scientific abstracts, and their labels and decision times are recorded. Check and dash markers indicate expert-coded usefulness for the schematic only and were not displayed to workers.</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M 0 1 L 7 4.5 L 0 8" fill="none" stroke="#475569" stroke-width="1.5"/></marker></defs>
+<rect x="0" y="0" width="1600" height="708" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+<text x="48" y="53" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#111827" text-anchor="start">Same task, different reliability of crowd highlighting</text>
+<text x="48" y="86" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#65717D" text-anchor="start">Experiment 1  ·  Crowd-generated text highlighting  ·  Ramírez et al. (2019)</text>
+<line x1="48" y1="104" x2="1552" y2="104" stroke="#E5E9ED" stroke-width="1.5" stroke-linecap="round" />
+<text x="48" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start">1  ANNOTATION INPUT</text>
+<text x="359" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start">2  ASSIGNED HIGHLIGHTING CONDITION</text>
+<text x="1193" y="144" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#435365" text-anchor="start">3  HUMAN RESPONSE</text>
+<rect x="48" y="184" width="262" height="386" rx="12" fill="#F9FAFB" stroke="#D9DEE5" stroke-width="1.4"/>
+<text x="68" y="218" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start">Scientific abstract</text>
+<text x="68" y="247" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52606D" text-anchor="start">Same binary question</text>
+<rect x="68" y="271" width="222" height="159" rx="8" fill="#FFFFFF" stroke="#E0E5EA" stroke-width="1"/>
+<text x="82" y="297" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#4B5563" text-anchor="start">Title + abstract</text>
+<rect x="82" y="309" width="174" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="324" width="192" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="339" width="163" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="354" width="186" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="369" width="168" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="384" width="194" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<rect x="82" y="399" width="140" height="6" rx="3" fill="#CFD6DE" stroke="none" stroke-width="0"/>
+<text x="68" y="466" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Is this study about</text>
+<text x="68" y="492" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">older adults (60+)?</text>
+<rect x="68" y="514" width="88" height="33" rx="16" fill="#FFFFFF" stroke="#B6C0CB" stroke-width="1.3"/>
+<text x="112" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#364152" text-anchor="middle">YES</text>
+<rect x="164" y="514" width="88" height="33" rx="16" fill="#FFFFFF" stroke="#B6C0CB" stroke-width="1.3"/>
+<text x="208" y="536" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#364152" text-anchor="middle">NO</text>
+<rect x="359" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="375" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">Baseline</text>
+<text x="375" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">No highlighting</text>
+<rect x="375" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="382" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="445" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="452" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="515" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="522" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<text x="375" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">No highlighting on any document</text>
+<rect x="618" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="634" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">0% useful</text>
+<text x="634" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">Only non-useful passages</text>
+<rect x="634" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="641" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="653" y="279" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="675" y="248" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="679" y1="256" x2="685" y2="256" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<rect x="704" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="711" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="723" y="279" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="745" y="248" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="749" y1="256" x2="755" y2="256" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<rect x="774" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="781" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="793" y="279" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="815" y="248" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="819" y1="256" x2="825" y2="256" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<text x="634" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">0 of 3 documents useful</text>
+<rect x="877" y="184" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="893" y="211" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">33% useful</text>
+<text x="893" y="232" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">Mixed-quality highlighting</text>
+<rect x="893" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="900" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="901" y="263" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="934" y="248" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 937.5 255 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="963" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="970" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="982" y="279" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="1004" y="248" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="1008" y1="256" x2="1014" y2="256" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<rect x="1033" y="246" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="1040" y="257" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="265" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="273" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="281" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1052" y="279" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="1074" y="248" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="1078" y1="256" x2="1084" y2="256" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<text x="893" y="320" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">1 of 3 documents useful</text>
+<rect x="359" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="375" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">66% useful</text>
+<text x="375" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">Mixed-quality highlighting</text>
+<rect x="375" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="382" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="382" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="383" y="438" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="416" y="423" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 419.5 430 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="445" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="452" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="452" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="453" y="438" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="486" y="423" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 489.5 430 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="515" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="522" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="522" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="534" y="454" width="25" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="556" y="423" width="15" height="16" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="560" y1="431" x2="566" y2="431" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<text x="375" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">2 of 3 documents useful</text>
+<rect x="618" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="634" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">100% useful</text>
+<text x="634" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">Only useful passages</text>
+<rect x="634" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="641" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="641" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="642" y="438" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="675" y="423" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 678.5 430 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="704" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="711" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="711" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="712" y="438" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="745" y="423" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 748.5 430 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="774" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="781" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="781" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="782" y="438" width="38" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="815" y="423" width="15" height="16" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 818.5 430 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="634" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">3 of 3 documents useful</text>
+<rect x="877" y="359" width="238" height="155" rx="10" fill="#FFFFFF" stroke="#D6DCE3" stroke-width="1.5"/>
+<text x="893" y="386" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">Aggregation</text>
+<rect x="1043" y="369" width="55" height="22" rx="11" fill="#F6EBC8" stroke="none" stroke-width="0"/>
+<text x="1070.5" y="385" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" fill="#5B471B" text-anchor="middle">merged</text>
+<text x="893" y="407" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#52606D" text-anchor="start">Combine crowd highlights</text>
+<rect x="893" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="900" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="900" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="905" y="438" width="28" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="910" y="446" width="23" height="7" rx="1.5" fill="#F7E7B1" stroke="none" stroke-width="0"/>
+<rect x="963" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="970" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="970" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="975" y="438" width="28" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="980" y="446" width="23" height="7" rx="1.5" fill="#F7E7B1" stroke="none" stroke-width="0"/>
+<rect x="1033" y="421" width="59" height="50" rx="4" fill="#FFFFFF" stroke="#CDD6DF" stroke-width="0.95"/>
+<rect x="1040" y="432" width="40" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="440" width="44" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="448" width="35" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1040" y="456" width="41" height="3.2" rx="1.6" fill="#C3CDD7" stroke="none" stroke-width="0"/>
+<rect x="1045" y="438" width="28" height="7" rx="1.5" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<rect x="1050" y="446" width="23" height="7" rx="1.5" fill="#F7E7B1" stroke="none" stroke-width="0"/>
+<text x="893" y="495" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#445265" text-anchor="start">Merged from multiple workers</text>
+<rect x="359" y="533" width="756" height="37" rx="7" fill="#F8FAFC" stroke="#E3E8EF" stroke-width="1"/>
+<text x="737" y="558" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#465569" text-anchor="middle">Percentages refer to documents with useful highlights, not words highlighted</text>
+<rect x="1193" y="184" width="358" height="386" rx="12" fill="#F9FAFB" stroke="#D9DEE5" stroke-width="1.4"/>
+<text x="1218" y="218" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#111827" text-anchor="start">Worker reads &amp; decides</text>
+<text x="1218" y="247" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#52606D" text-anchor="start">with the assigned support</text>
+<line x1="1218" y1="271" x2="1525" y2="271" stroke="#E1E5E9" stroke-width="1.5" stroke-linecap="round" />
+<rect x="1218" y="294" width="307" height="62" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1"/>
+<text x="1235" y="320" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Worker label</text>
+<text x="1235" y="341" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start">Relevant / not relevant</text>
+<rect x="1218" y="370" width="307" height="62" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1"/>
+<text x="1235" y="396" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Decision time</text>
+<text x="1235" y="417" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start">Seconds per judgment</text>
+<rect x="1218" y="446" width="307" height="95" rx="9" fill="#FFFFFF" stroke="#DCE2E9" stroke-width="1"/>
+<text x="1235" y="471" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#111827" text-anchor="start">Derived: correctness</text>
+<text x="1235" y="494" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start">Compare worker label</text>
+<text x="1235" y="514" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#52606D" text-anchor="start">with reference label</text>
+<line x1="314" y1="376" x2="350" y2="376" stroke="#475569" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1121" y1="376" x2="1184" y2="376" stroke="#475569" stroke-width="2.1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="48" y1="603" x2="1552" y2="603" stroke="#E5E9ED" stroke-width="1.5" stroke-linecap="round" />
+<text x="48" y="638" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="start">Schematic key:</text>
+<rect x="210" y="618" width="205" height="39" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="223" y="629" width="14" height="15" rx="6" fill="#E4F5EC" stroke="none" stroke-width="0"/>
+<path d="M 226 636 l 2.5 2.5 l 4.6 -5.1" fill="none" stroke="#236B4A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="249" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">Useful highlight</text>
+<rect x="429" y="618" width="237" height="39" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="442" y="629" width="14" height="15" rx="6" fill="#EDF0F3" stroke="none" stroke-width="0"/>
+<line x1="446" y1="636" x2="452" y2="636" stroke="#5A6776" stroke-width="1.6" stroke-linecap="round" />
+<text x="469" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">Non-useful highlight</text>
+<rect x="681" y="618" width="279" height="39" rx="19" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="695" y="629" width="32" height="15" rx="3" fill="#F6D77E" stroke="none" stroke-width="0"/>
+<text x="739" y="643" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#334155" text-anchor="start">Highlighted passage</text>
+<text x="48" y="687" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#77818E" text-anchor="start">Quality symbols are explanatory only and were not visible to workers; miniature documents illustrate a 3-item page.</text>
+</svg>
