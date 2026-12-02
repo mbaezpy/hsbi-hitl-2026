@@ -12,18 +12,18 @@ Design and implement an annotation task for your semester project, collect a sma
 - Define your annotation goal, unit, labels, decision rules, exceptions, and guidelines, including examples.
 - Use the banking intent-classification task specification from Lab 06 as a reference.
 - Implement your task in **Label Studio**, including the annotation interface and instructions.
-- Pilot the task, identify problems, and refine your guidelines or interface.
-- Collect approximately **20–30 annotated examples** from your project dataset. Where possible, obtain overlapping annotations from multiple annotators.
+- Pilot the task (small pilot), identify problems, and refine your guidelines or interface.
+- Collect approximately **20–30 annotated examples** from your project dataset. Where possible, obtain overlapping annotations from multiple annotators (3-5 judgements per item).
 
 Check the materials from [Lab 06 — Annotation Design and Label Studio](https://github.com/mbaezpy/hsbi-hitl-2026/tree/main/labs/Lab06) for templates, and guidance on how to approach the task. 
 
 ## 2. Annotation Quality Evaluation (Week 7)
 
-- Evaluate annotation quality using methods appropriate for your task and available data.
-- Measure annotator agreement where multiple judgments are available.
+- Evaluate annotation quality using methods appropriate for your task and available data (e.g., accuracy with respect to the reference label).
+- Measure annotator agreement where multiple judgments are available. Use one method (e.g., raw pairwise agreement, Cohen K).
 - Identify and examine disagreements, ambiguous items, and possible annotation errors.
-- Explore relevant quality checks, annotator reliability, or review procedures.
-- Implement one aggregation strategy.
+- Explore relevant quality checks, annotator reliability, or review procedures. Implement at least one quality check.
+- Implement at least one aggregation strategy.
 - Summarize your findings, limitations, and proposed improvements.
 
 The analysis and reporting can be done in a jupyter notebook. You don't need an external report. Just make sure that results are properly explained and documented. 
@@ -37,7 +37,7 @@ You may extend your project with one of the following:
 - **Model-assisted annotation:** Use model suggestions that annotators can accept, correct, or reject. Compare human-only and assisted annotation.
 - **Hybrid annotation pipelines:** If your original dataset includes multiple human judgments, simulate a pipeline combining model predictions and human annotations, such as confidence-based routing or alternative aggregation strategies.
 
-This task is optional.
+This task is optional, so you can also be creative and come up with your own experiments on the topics discussed during class. 
 
 Check the demos from [Lab 08 — Human–ML Annotation Pipelines](https://github.com/mbaezpy/hsbi-hitl-2026/blob/main/labs/Lab08/) as reference examples. 
 
