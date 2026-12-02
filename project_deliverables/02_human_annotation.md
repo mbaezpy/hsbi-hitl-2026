@@ -66,9 +66,11 @@ Submit one entry per team in **ILIAS → Project Deliverables**, including:
 - Project name and team members.
 - GitHub repository URL.
 - Direct links to your annotation specification and quality-evaluation notebook.
-- Git commit hash identifying the submitted version.
+
 
 Make sure all code, configurations, and results are committed to GitHub and accessible before submitting.
+
+If you want to keep your project private, add the lecturer as Contributor. 
 
 No additional PDF or ZIP file is required.
 
