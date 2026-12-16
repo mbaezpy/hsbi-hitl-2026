@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+datasets
+jupyter
+matplotlib
+pillow
+torch
+torchvision
+lime
+scikit-image
